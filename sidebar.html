@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Prompt Book</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+  <link rel="stylesheet" href="sidebar.css">
+</head>
+<body>
+  <!-- Main View -->
+  <div id="main-view">
+    <header>
+      <h1>Prompt Book</h1>
+      <button id="btn-settings" class="icon-btn" title="Settings">
+        <i class="ti ti-settings"></i>
+      </button>
+    </header>
+
+    <div class="search-container">
+      <i class="ti ti-search search-icon"></i>
+      <input type="text" id="search-input" placeholder="Search prompts...">
+      <button id="btn-clear-search" class="icon-btn hidden" title="Clear">
+        <i class="ti ti-x"></i>
+      </button>
+    </div>
+
+    <div class="tabs-container">
+      <div id="category-tabs" class="tabs-scroll">
+        <!-- Tabs injected here -->
+      </div>
+    </div>
+
+    <div class="stats-bar">
+      <span id="prompt-count">0 prompts</span>
+    </div>
+
+    <div id="prompt-list" class="prompt-list">
+      <!-- Pinned section -->
+      <div id="pinned-section" class="section hidden">
+        <div class="section-header" id="pinned-header">
+          <span>Pinned (<span id="pinned-count">0</span>)</span>
+          <i class="ti ti-chevron-down"></i>
+        </div>
+        <div id="pinned-content" class="section-content"></div>
+      </div>
+
+      <!-- Recent section -->
+      <div id="recent-section" class="section hidden">
+        <div class="section-header" id="recent-header">
+          <span>Recent</span>
+          <i class="ti ti-chevron-down"></i>
+        </div>
+        <div id="recent-content" class="section-content"></div>
+      </div>
+
+      <!-- Category Content -->
+      <div id="category-content"></div>
+    </div>
+  </div>
+
+  <!-- Settings View -->
+  <div id="settings-view" class="hidden">
+    <header>
+      <button id="btn-back" class="icon-btn" title="Back">
+        <i class="ti ti-arrow-left"></i>
+      </button>
+      <h1>Settings</h1>
+    </header>
+
+    <div class="settings-content">
+      <div class="setting-item">
+        <label for="toggle-autoinject">Auto-inject on copy</label>
+        <label class="switch">
+          <input type="checkbox" id="toggle-autoinject">
+          <span class="slider"></span>
+        </label>
+      </div>
+
+      <div class="setting-item">
+        <label for="select-default-cat">Default Category</label>
+        <select id="select-default-cat">
+          <!-- Options injected here -->
+        </select>
+      </div>
+
+      <button id="btn-clear-recents" class="btn danger-btn">Clear Recents</button>
+      <button id="btn-clear-usage" class="btn danger-btn">Clear Usage Data</button>
+    </div>
+  </div>
+
+  <!-- Error Toast -->
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="sidebar.js"></script>
+</body>
+</html>

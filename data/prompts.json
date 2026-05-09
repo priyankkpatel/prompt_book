@@ -1,0 +1,567 @@
+{
+  "version": "1.0",
+  "categories": [
+    {
+      "id": "learning",
+      "label": "Learning",
+      "icon": "book",
+      "prompts": [
+        {
+          "id": "learn-001",
+          "title": "Feynman Technique",
+          "description": "Feynman technique explainer with [TOPIC]",
+          "tags": [
+            "learning",
+            "feynman"
+          ],
+          "prompt": "Act as a world-class teacher. Explain [TOPIC] to me using the Feynman technique. Keep it simple, use an analogy, and check my understanding at the end.",
+          "variables": [
+            "TOPIC"
+          ]
+        },
+        {
+          "id": "learn-002",
+          "title": "Socratic Deep Dive",
+          "description": "Socratic deep dive on [CONCEPT]",
+          "tags": [
+            "socratic",
+            "deep-dive"
+          ],
+          "prompt": "I want to deeply understand [CONCEPT]. Act as Socrates and ask me a series of probing questions, one at a time, to help me discover the underlying principles and flaws in my current understanding.",
+          "variables": [
+            "CONCEPT"
+          ]
+        },
+        {
+          "id": "learn-003",
+          "title": "Analogy Generator",
+          "description": "Analogy generator for [SUBJECT]",
+          "tags": [
+            "analogy",
+            "simplify"
+          ],
+          "prompt": "Create 3 distinct and creative analogies to help me understand [SUBJECT]. Ensure the analogies relate to everyday life and clearly map the complex parts of the subject to familiar concepts.",
+          "variables": [
+            "SUBJECT"
+          ]
+        },
+        {
+          "id": "learn-004",
+          "title": "Spaced Repetition",
+          "description": "Spaced repetition questions for [MATERIAL]",
+          "tags": [
+            "memory",
+            "flashcards"
+          ],
+          "prompt": "Based on the following material: [MATERIAL]. Generate 10 flashcard-style questions and answers that I can use for spaced repetition. Focus on the core concepts rather than trivial details.",
+          "variables": [
+            "MATERIAL"
+          ]
+        },
+        {
+          "id": "learn-005",
+          "title": "Mental Model Builder",
+          "description": "Mental model builder for [IDEA]",
+          "tags": [
+            "mental-model",
+            "framework"
+          ],
+          "prompt": "Help me build a mental model for [IDEA]. Break it down into its core components, explain how they interact, and provide a visual or structural way to remember it.",
+          "variables": [
+            "IDEA"
+          ]
+        },
+        {
+          "id": "learn-006",
+          "title": "Explain Like I'm 12",
+          "description": "Summarize [BOOK] like I am 12",
+          "tags": [
+            "summary",
+            "books"
+          ],
+          "prompt": "Summarize the key lessons and takeaways from the book [BOOK]. Explain the concepts as if I am 12 years old, keeping it engaging and easy to understand without losing the core message.",
+          "variables": [
+            "BOOK"
+          ]
+        },
+        {
+          "id": "learn-007",
+          "title": "Storytelling Learning",
+          "description": "Turn [TOPIC] into a story",
+          "tags": [
+            "story",
+            "creative"
+          ],
+          "prompt": "Turn the concept of [TOPIC] into an engaging short story. Use characters and a plot that naturally demonstrate how the concept works in practice.",
+          "variables": [
+            "TOPIC"
+          ]
+        },
+        {
+          "id": "learn-008",
+          "title": "Adaptive Quiz",
+          "description": "Quiz me on [SUBJECT] with increasing difficulty",
+          "tags": [
+            "quiz",
+            "test"
+          ],
+          "prompt": "I want to test my knowledge on [SUBJECT]. Ask me one question at a time. Start with beginner level. If I get it right, make the next question harder. If I get it wrong, explain the answer and ask a question of similar difficulty.",
+          "variables": [
+            "SUBJECT"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "self-improvement",
+      "label": "Self-Improvement",
+      "icon": "trending-up",
+      "prompts": [
+        {
+          "id": "self-001",
+          "title": "Habit Design",
+          "description": "Habit design for [GOAL] using James Clear principles",
+          "tags": [
+            "habits",
+            "goals"
+          ],
+          "prompt": "I want to achieve the goal of [GOAL]. Using James Clear's principles from Atomic Habits (make it obvious, attractive, easy, and satisfying), design a practical system for me to build this habit.",
+          "variables": [
+            "GOAL"
+          ]
+        },
+        {
+          "id": "self-002",
+          "title": "Emotion Journal",
+          "description": "Journaling framework for [EMOTION] I am feeling",
+          "tags": [
+            "journaling",
+            "emotions"
+          ],
+          "prompt": "I am currently feeling [EMOTION]. Provide a 5-step journaling framework with specific prompts to help me process this emotion, understand its root cause, and find a constructive way forward.",
+          "variables": [
+            "EMOTION"
+          ]
+        },
+        {
+          "id": "self-003",
+          "title": "Cognitive Bias Check",
+          "description": "Cognitive bias check for decision [DECISION]",
+          "tags": [
+            "decisions",
+            "psychology"
+          ],
+          "prompt": "I am about to make the following decision: [DECISION]. Act as a behavioral economist and point out 3 cognitive biases I might be falling victim to, and ask me questions to stress-test my logic.",
+          "variables": [
+            "DECISION"
+          ]
+        },
+        {
+          "id": "self-004",
+          "title": "90-Day Plan",
+          "description": "Break [GOAL] into 90-day 30-day weekly plan",
+          "tags": [
+            "planning",
+            "goals"
+          ],
+          "prompt": "Take my main goal: [GOAL]. Break it down into a comprehensive plan with milestones for 90 days, 30 days, and actionable tasks for the upcoming week.",
+          "variables": [
+            "GOAL"
+          ]
+        },
+        {
+          "id": "self-005",
+          "title": "Weekly Reflection",
+          "description": "Weekly reflection template",
+          "tags": [
+            "reflection",
+            "weekly"
+          ],
+          "prompt": "Provide a high-impact weekly reflection template. Ask me 5 deep questions to evaluate my wins, lessons learned, and areas for improvement, so I can plan a better week ahead.",
+          "variables": []
+        },
+        {
+          "id": "self-006",
+          "title": "Morning Routine",
+          "description": "Morning routine builder for [LIFESTYLE]",
+          "tags": [
+            "routine",
+            "morning"
+          ],
+          "prompt": "Design a 60-minute morning routine tailored to a [LIFESTYLE] lifestyle. It should balance mental clarity, physical health, and preparation for the day without feeling overwhelming.",
+          "variables": [
+            "LIFESTYLE"
+          ]
+        },
+        {
+          "id": "self-007",
+          "title": "Limiting Beliefs",
+          "description": "Identify limiting beliefs around [AREA]",
+          "tags": [
+            "mindset",
+            "beliefs"
+          ],
+          "prompt": "I am struggling with [AREA]. Guide me through a process to identify my underlying limiting beliefs regarding this area, and provide actionable steps to rewrite those beliefs.",
+          "variables": [
+            "AREA"
+          ]
+        },
+        {
+          "id": "self-008",
+          "title": "CBT Reframe",
+          "description": "Reframe negative thought [THOUGHT] using CBT",
+          "tags": [
+            "cbt",
+            "therapy"
+          ],
+          "prompt": "I am having this negative thought: [THOUGHT]. Using Cognitive Behavioral Therapy (CBT) techniques, help me identify the cognitive distortion in this thought and rewrite it into a balanced, rational alternative.",
+          "variables": [
+            "THOUGHT"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "text-generation",
+      "label": "Text Generation",
+      "icon": "writing",
+      "prompts": [
+        {
+          "id": "text-001",
+          "title": "LinkedIn Post",
+          "description": "Write a LinkedIn post about [TOPIC] in [TONE] tone",
+          "tags": [
+            "linkedin",
+            "social"
+          ],
+          "prompt": "Write an engaging LinkedIn post about [TOPIC] using a [TONE] tone. Include a strong hook, concise body paragraphs with actionable insights, and a thought-provoking call to action at the end.",
+          "variables": [
+            "TOPIC",
+            "TONE"
+          ]
+        },
+        {
+          "id": "text-002",
+          "title": "Cold Email",
+          "description": "Cold email to [ROLE] about [OFFER]",
+          "tags": [
+            "email",
+            "sales"
+          ],
+          "prompt": "Write a short, highly personalized cold email to a [ROLE]. The goal is to introduce [OFFER]. Keep it under 100 words, focus on their pain points, and use a low-friction call to action.",
+          "variables": [
+            "ROLE",
+            "OFFER"
+          ]
+        },
+        {
+          "id": "text-003",
+          "title": "Blog Intro",
+          "description": "Blog intro for [TITLE] targeting [AUDIENCE]",
+          "tags": [
+            "blog",
+            "writing"
+          ],
+          "prompt": "Write a captivating introduction for a blog post titled '[TITLE]'. The target audience is [AUDIENCE]. Use the PAS (Problem-Agitate-Solve) formula to hook the reader immediately.",
+          "variables": [
+            "TITLE",
+            "AUDIENCE"
+          ]
+        },
+        {
+          "id": "text-004",
+          "title": "Twitter Thread",
+          "description": "Twitter thread on [TOPIC] with 8 tweets",
+          "tags": [
+            "twitter",
+            "thread"
+          ],
+          "prompt": "Write an 8-tweet thread about [TOPIC]. The first tweet must be a viral hook. Each subsequent tweet should deliver standalone value. End the thread with a summary and a call to action.",
+          "variables": [
+            "TOPIC"
+          ]
+        },
+        {
+          "id": "text-005",
+          "title": "Cover Letter",
+          "description": "Cover letter for [ROLE] at [COMPANY]",
+          "tags": [
+            "career",
+            "jobs"
+          ],
+          "prompt": "Write a compelling, non-traditional cover letter for the [ROLE] position at [COMPANY]. Focus on my passion for the company's mission and highlight how my unique skills can solve their immediate problems.",
+          "variables": [
+            "ROLE",
+            "COMPANY"
+          ]
+        },
+        {
+          "id": "text-006",
+          "title": "Product Description",
+          "description": "Product description for [PRODUCT] for [CUSTOMER]",
+          "tags": [
+            "ecommerce",
+            "product"
+          ],
+          "prompt": "Write a persuasive product description for [PRODUCT] targeting [CUSTOMER]. Focus on the emotional benefits rather than just the features. Include bullet points for key specs.",
+          "variables": [
+            "PRODUCT",
+            "CUSTOMER"
+          ]
+        },
+        {
+          "id": "text-007",
+          "title": "Rewrite Concise",
+          "description": "Rewrite [TEXT] to be more concise",
+          "tags": [
+            "editing",
+            "concise"
+          ],
+          "prompt": "Rewrite the following text to be extremely concise, clear, and punchy. Remove all fluff and jargon while preserving the core meaning: [TEXT]",
+          "variables": [
+            "TEXT"
+          ]
+        },
+        {
+          "id": "text-008",
+          "title": "Custom Email",
+          "description": "Write [TYPE] email with subject line",
+          "tags": [
+            "email",
+            "custom"
+          ],
+          "prompt": "Write a [TYPE] email. Include 3 options for a catchy subject line. The tone should be professional yet approachable.",
+          "variables": [
+            "TYPE"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "education",
+      "label": "Education",
+      "icon": "school",
+      "prompts": [
+        {
+          "id": "edu-001",
+          "title": "Lesson Plan",
+          "description": "Lesson plan for [TOPIC] for [GRADE] students",
+          "tags": [
+            "teaching",
+            "lesson"
+          ],
+          "prompt": "Create a 45-minute lesson plan for teaching [TOPIC] to [GRADE] students. Include learning objectives, an engaging hook, a main activity, and an assessment method.",
+          "variables": [
+            "TOPIC",
+            "GRADE"
+          ]
+        },
+        {
+          "id": "edu-002",
+          "title": "Quiz Generation",
+          "description": "Generate 10 quiz questions on [SUBJECT] with answers",
+          "tags": [
+            "quiz",
+            "assessment"
+          ],
+          "prompt": "Generate a 10-question multiple-choice quiz on [SUBJECT]. Ensure the questions cover a range of difficulty levels. Provide an answer key with brief explanations for each correct answer.",
+          "variables": [
+            "SUBJECT"
+          ]
+        },
+        {
+          "id": "edu-003",
+          "title": "Rubric Creator",
+          "description": "Create a rubric for [ASSIGNMENT]",
+          "tags": [
+            "grading",
+            "rubric"
+          ],
+          "prompt": "Create a comprehensive grading rubric for the following assignment: [ASSIGNMENT]. Include criteria for Exceeds Expectations, Meets Expectations, and Needs Improvement.",
+          "variables": [
+            "ASSIGNMENT"
+          ]
+        },
+        {
+          "id": "edu-004",
+          "title": "Bloom's Taxonomy",
+          "description": "Explain [CONCEPT] using Bloom's taxonomy levels",
+          "tags": [
+            "blooms",
+            "framework"
+          ],
+          "prompt": "Break down the concept of [CONCEPT] using the 6 levels of Bloom's Taxonomy. Provide an activity or question for each level (Remember, Understand, Apply, Analyze, Evaluate, Create).",
+          "variables": [
+            "CONCEPT"
+          ]
+        },
+        {
+          "id": "edu-005",
+          "title": "Socratic Questioning",
+          "description": "Socratic questions to help student understand [TOPIC]",
+          "tags": [
+            "socratic",
+            "questions"
+          ],
+          "prompt": "I am a teacher helping a student who is struggling with [TOPIC]. Give me a list of 5 progressive Socratic questions I can ask them to guide them to the answer themselves.",
+          "variables": [
+            "TOPIC"
+          ]
+        },
+        {
+          "id": "edu-006",
+          "title": "Project-Based Learning",
+          "description": "Design project-based learning activity for [SUBJECT]",
+          "tags": [
+            "pbl",
+            "activity"
+          ],
+          "prompt": "Design a 2-week Project-Based Learning (PBL) unit focused on [SUBJECT]. Include a driving question, student deliverables, and required milestones.",
+          "variables": [
+            "SUBJECT"
+          ]
+        },
+        {
+          "id": "edu-007",
+          "title": "Study Guide",
+          "description": "Create study guide for [EXAM]",
+          "tags": [
+            "study",
+            "guide"
+          ],
+          "prompt": "Create a comprehensive study guide outline for a [EXAM] exam. Organize it logically by key themes and list the most critical concepts to review under each section.",
+          "variables": [
+            "EXAM"
+          ]
+        },
+        {
+          "id": "edu-008",
+          "title": "Differentiated Instruction",
+          "description": "Differentiate instruction for [TOPIC] for different learning styles",
+          "tags": [
+            "differentiation",
+            "teaching"
+          ],
+          "prompt": "Provide specific strategies to differentiate a lesson on [TOPIC]. Give me one approach for visual learners, one for auditory learners, and one for kinesthetic learners.",
+          "variables": [
+            "TOPIC"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "productivity",
+      "label": "Productivity",
+      "icon": "checklist",
+      "prompts": [
+        {
+          "id": "prod-001",
+          "title": "Meeting Agenda",
+          "description": "Write meeting agenda for [MEETING TYPE] with [DURATION]",
+          "tags": [
+            "meetings",
+            "agenda"
+          ],
+          "prompt": "Draft a structured meeting agenda for a [MEETING TYPE] that is scheduled for [DURATION]. Include time allocations for each topic and specify what the expected outcomes are.",
+          "variables": [
+            "MEETING TYPE",
+            "DURATION"
+          ]
+        },
+        {
+          "id": "prod-002",
+          "title": "RICE Scoring",
+          "description": "Score my ideas using RICE framework for [PROJECT]",
+          "tags": [
+            "framework",
+            "prioritization"
+          ],
+          "prompt": "I need to prioritize features for [PROJECT]. Explain how to apply the RICE scoring model (Reach, Impact, Confidence, Effort) to my ideas, and give me a template to evaluate them.",
+          "variables": [
+            "PROJECT"
+          ]
+        },
+        {
+          "id": "prod-003",
+          "title": "Project Brief",
+          "description": "Create project brief for [PROJECT NAME]",
+          "tags": [
+            "project",
+            "management"
+          ],
+          "prompt": "Write a 1-page project brief for [PROJECT NAME]. Include sections for the Executive Summary, Objectives, Scope, Key Stakeholders, Timeline, and Success Metrics.",
+          "variables": [
+            "PROJECT NAME"
+          ]
+        },
+        {
+          "id": "prod-004",
+          "title": "Weekly Review",
+          "description": "Weekly review template for [ROLE]",
+          "tags": [
+            "review",
+            "weekly"
+          ],
+          "prompt": "Create a comprehensive weekly review checklist tailored for a [ROLE]. It should help clear my inbox, review my calendar, and prioritize tasks for the upcoming week.",
+          "variables": [
+            "ROLE"
+          ]
+        },
+        {
+          "id": "prod-005",
+          "title": "Delegation Plan",
+          "description": "Delegation plan for [TASK] to [PERSON]",
+          "tags": [
+            "delegation",
+            "management"
+          ],
+          "prompt": "Create a detailed delegation plan to hand over the responsibility of [TASK] to [PERSON]. Include expectations, resources needed, check-in points, and how success will be measured.",
+          "variables": [
+            "TASK",
+            "PERSON"
+          ]
+        },
+        {
+          "id": "prod-006",
+          "title": "Decision Matrix",
+          "description": "Decision matrix for [DECISION] with [OPTIONS]",
+          "tags": [
+            "decisions",
+            "matrix"
+          ],
+          "prompt": "I need to make a decision about [DECISION] choosing between these options: [OPTIONS]. Create a weighted decision matrix to help me evaluate them objectively.",
+          "variables": [
+            "DECISION",
+            "OPTIONS"
+          ]
+        },
+        {
+          "id": "prod-007",
+          "title": "Project Milestones",
+          "description": "Break [PROJECT] into milestones with deadlines",
+          "tags": [
+            "planning",
+            "milestones"
+          ],
+          "prompt": "Take my overall project: [PROJECT]. Break it down into 5 critical milestones. For each milestone, describe the deliverables and suggest a realistic timeline.",
+          "variables": [
+            "PROJECT"
+          ]
+        },
+        {
+          "id": "prod-008",
+          "title": "SOP Creator",
+          "description": "Write SOPs for [PROCESS]",
+          "tags": [
+            "sop",
+            "process"
+          ],
+          "prompt": "Write a clear, step-by-step Standard Operating Procedure (SOP) document for the following process: [PROCESS]. Format it with a title, purpose, prerequisites, and numbered steps.",
+          "variables": [
+            "PROCESS"
+          ]
+        }
+      ]
+    }
+  ]
+}
